@@ -2,68 +2,82 @@
 
 ## Overview
 
-StudySwap is a concept for a centralized academic resource-sharing platform designed to address a common challenge faced by college students: study materials are often scattered across WhatsApp groups, personal chats, PDFs, and cloud drives, making them difficult to find when needed.
+StudySwap is a system design and platform concept focused on solving the problem of fragmented academic resources across messaging platforms and informal sharing channels.
 
-This project was developed as part of an academic venture and system design initiative.
-
----
-
-## Problem Statement
-
-Students frequently spend significant time searching for notes, lab manuals, question papers, and learning resources distributed across multiple communication channels.
-
-StudySwap aims to provide a single platform where students can discover, organize, and share academic resources efficiently.
+The project explores how a centralized academic resource-sharing platform could improve accessibility, organization, collaboration, and learning efficiency for students.
 
 ---
 
-## Proposed Features
+## Project Scope
 
-* Centralized note repository
-* Search and filtering functionality
-* Peer-to-peer resource sharing
-* Recommendation system
-* Analytics dashboard
-* Notification system
-* Access control and permissions
-* Discussion and collaboration tools
-* AI-assisted resource organization
+This project includes:
 
----
-
-## Project Work Completed
-
-* Problem identification and analysis
-* User research and validation
-* Customer and stakeholder analysis
-* System architecture design
-* Use case diagram creation
-* Activity diagram creation
-* Competitor analysis
-* Venture feasibility assessment
+* Problem analysis
+* Requirements engineering
+* System design
+* UML modeling
+* Software architecture design
+* User workflow design
+* Venture feasibility analysis
 
 ---
 
-## Technologies & Methodologies
+## Key Modules Designed
 
-* System Design
-* UML Modeling
+* User Authentication
+* User Profile Management
+* Notes Upload & Storage
+* Search & Filtering
+* Notes Categorization
+* Recommendations
+* Ratings & Reviews
+* Bookmarking
+* Admin Dashboard
+* Approval Workflow
+* Notifications
+* Analytics & Reporting
+* Security & Privacy
+* Accessibility Features
+* Backup & Recovery
+
+Advanced concepts explored:
+
+* AI-assisted learning
+* Personalized recommendations
+* Learning analytics
+* Content transformation
+* Career guidance integration
+
+---
+
+## Documentation Included
+
+* Software Requirements Specification
 * Use Case Diagrams
 * Activity Diagrams
-* Product Design
-* Business Analysis
+* Sequence Diagrams
+* Architectural Design
+* Venture Analysis
+
+---
+
+## My Contributions
+
+* Problem identification
+* Product ideation
+* System analysis
+* UML modeling
+* Feature planning
+* Venture development
+* Documentation
 
 ---
 
 ## Future Scope
 
-* Mobile application
-* AI-powered recommendations
-* Personalized learning assistance
-* Learning analytics dashboard
-* Cross-college collaboration network
+Future implementation may include:
 
----
-
-## Repository Contents
-
-This repository contains project documentation, system design artifacts, and venture analysis developed during the StudySwap project.
+* Full-stack web application
+* AI-powered note recommendations
+* Smart learning analytics
+* Cross-college collaboration ecosystem
